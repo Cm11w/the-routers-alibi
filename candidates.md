@@ -112,3 +112,7 @@ Why G wins, explicitly against v1 and every variant above:
   re-requested in seconds while a landlord's agreement may never recur;
   the 'admin' password is a familiar tech joke (criterion 4), and its
   bend is association, not the double-meaning flip of criterion 2.
+
+## Revision after round 1 (rank 541/2404, 57.4%)
+
+Chosen revision (84 chars): "Sorry I froze mid-bid: you shouted 'sold!' and I thought the house was finally mine." Worst-moment stakes: a house auction mid-bid. Turn: "sold!" first reads as the auction result, then swerves — the router thought the house was its own. Personality: a router that serves a house it does not own, longing for one. Fresh: auction/bid/sold appear in 0-2 of 2,712 public titles, while interviews (68), microwaves (113) and proposals (13) are saturated. Runner-up: "Sorry I cut out as the bank said 'approved': I've been denied by every network I've ever loved." (95 chars) — the denied pun is clever, but the auction turn lands harder on the first read.
