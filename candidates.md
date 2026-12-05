@@ -116,3 +116,41 @@ Why G wins, explicitly against v1 and every variant above:
 ## Revision after round 1 (rank 541/2404, 57.4%)
 
 Chosen revision (84 chars): "Sorry I froze mid-bid: you shouted 'sold!' and I thought the house was finally mine." Worst-moment stakes: a house auction mid-bid. Turn: "sold!" first reads as the auction result, then swerves — the router thought the house was its own. Personality: a router that serves a house it does not own, longing for one. Fresh: auction/bid/sold appear in 0-2 of 2,712 public titles, while interviews (68), microwaves (113) and proposals (13) are saturated. Runner-up: "Sorry I cut out as the bank said 'approved': I've been denied by every network I've ever loved." (95 chars) — the denied pun is clever, but the auction turn lands harder on the first read.
+
+## Revision after round 2 (rank 792/2896, score 450301 ~45.0%)
+
+The auction line ranked 792 of 2,896 in round 2 — worse than round 1's
+landlord line (541/2404, 57.4%). Diagnosis: a bidder does not shout 'sold!'
+(the auctioneer does), so causality was muddled; the turn was never set up;
+and the line had no router-specific detail. The board neighbours at ranks
+787–797 are generic interview/proposal/microwave lines. The ranks 51–100
+sample ("middle of the pack") shows the strong pattern: a specific quoted
+phrase at the exact worst second, a router motive causally linked to the
+drop (self-defence against replacement, commitment panic, wanting proof of
+a boast, invisibility), and a router-specific life detail (connection logs,
+the box in the corner, years of watching the household), in ~100–130
+chars. The DHCP-lease commitment motif is saturated.
+
+Thirteen candidates (81–119 chars) were scored by an independent revisor
+against the five judge criteria. Top three: (1) the suggestible exam line,
+(2) therapy 'unheard' ("I carry every word in this house, and nobody hears
+me"), (3) checkout 'eviction' ("you call it an upgrade, I call it an
+eviction"). The therapy line's laugh is poignant and its invisibility motif
+already appears in the 51–100 sample; the eviction line's replacement
+self-defence is the sample's most crowded strong pattern.
+
+Final (123 chars): "I died on your exam's last question: you whispered
+'please don't die' at my blinking light, and I am extremely suggestible."
+
+- Criterion 1: dying on the last exam question is an irreversible worst
+  second; the whisper was addressed to the router's light, so its
+  suggestibility genuinely causes the drop.
+- Criterion 2: the plea for survival produces death — 'die'/'died' echo,
+  with 'suggestible' landing as the final word. The quote sets up the turn.
+- Criterion 3: 'extremely suggestible' is a fragile personality trait, and
+  the blinking light gives the router a body.
+- Criterion 4: the suggestibility mechanism avoids every saturated motif
+  (interviews, proposals/DHCP, microwaves, landlord, replacement).
+- Criterion 5: exam, last question, 'please don't die' — instant.
+- Tie-break: 123 bytes, inside the proven 100–130 strong band; the
+  criterion 1/3 gains outweigh the shorter 104-char variant.
